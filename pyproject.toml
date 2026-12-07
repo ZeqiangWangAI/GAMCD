@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamcd"
+version = "1.0.0"
+description = "Guideline-Anchored Multi-Source Collinearity Debiasing (GAMCD) for Clinical Free-Text Health Records"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Zeqiang Wang", email = "zeqiang.wang@surrey.ac.uk" }]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.12.0",
+    "datasets>=3.0.0",
+    "huggingface-hub>=0.25.0",
+    "lightgbm>=4.5.0",
+    "lxml>=5.0.0",
+    "matplotlib>=3.9.0",
+    "networkx>=3.3",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "pillow>=10.0.0",
+    "pyarrow>=17.0.0",
+    "pydantic>=2.8.0",
+    "python-pptx>=1.0.0",
+    "requests>=2.32.0",
+    "scikit-learn>=1.5.0",
+    "scienceplots>=2.1.1",
+    "scipy>=1.14.0",
+    "torch>=2.4.0",
+    "xgboost>=2.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

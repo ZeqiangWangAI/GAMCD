@@ -1,0 +1,30 @@
+# Strictly exclude all restricted clinical data & derived encounter artifacts
+data/
+results/
+runs/
+clinician_audit_package/
+*.jsonl
+*.parquet
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.csv
+*.tsv
+
+# Python & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Secrets & OS clutter
+.env
+.env.*
+.DS_Store
+*.log
